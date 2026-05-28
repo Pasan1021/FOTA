@@ -1,2 +1,2 @@
  version=1.0.15
- url=https://raw.githubusercontent.com/<user>/<repo>/<branch>/firmware/nova_fota.bin
+ url=https://raw.githubusercontent.com/Pasan1021/FOTA/main/nova_fota.bin
