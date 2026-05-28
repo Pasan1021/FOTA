@@ -1,0 +1,2 @@
+ version=1.0.15
+ url=https://raw.githubusercontent.com/<user>/<repo>/<branch>/firmware/nova_fota.bin
