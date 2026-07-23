@@ -1,2 +1,2 @@
- version=1.0.15
- url=https://raw.githubusercontent.com/Pasan1021/FOTA/main/nova_fota.bin
+version=1.0.16
+url=https://firmware-test-norvi.s3.us-west-2.amazonaws.com/NVA-7-v1.0.1.ino.bin
